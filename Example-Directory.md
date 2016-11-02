@@ -2,7 +2,7 @@
 
 ## Bar chart
 <p align="left">
-  <img src="https://github.com/SunnerLi/Hurry/blob/master/Img/hurry_icon.png" height=128 width=128/>
+  <img src="https://github.com/SunnerLi/chart/blob/master/img/barChart1.jpg"/>
 </p>
 ```python
 x = ['Buring\nxiancao', 'Hot\norange\ntea', 'Hot\nred\nbean\nsoup', 'Coffee\nsmoothies', 'Cold\nmilk\ntea']
