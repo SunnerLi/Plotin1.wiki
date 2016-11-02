@@ -1,4 +1,5 @@
 # Plotin1
+[![Packagist](https://img.shields.io/badge/Status-underdevelop+-red.svg)]()</br>   
 ### A simple matplotlib wrapper that can make you draw the result in 1 line
 <br\>
 <br\>
