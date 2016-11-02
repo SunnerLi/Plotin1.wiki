@@ -18,7 +18,7 @@ To be notice, plotin1 isn't the substitution of the matplotlib. On the country, 
 * Matplotlib-based wrapper    
 * Simple to use    
 <br\>
-<br\>
+<br\>    
 ## Install
 1. ```apt-get install libfreetype6-dev```
 2. ```pip install matplotlib --grade```
