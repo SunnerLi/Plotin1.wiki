@@ -32,6 +32,7 @@ To be notice, plotin1 isn't the substitution of the matplotlib. On the country, 
 5. move plotin1.py to the directory of the code
 <br\>
 <br\>
+ 
 ## Notice
 1. The version of matplotlib should be over 1.4    
 2. This project hasn't upload to pypi, so you should put the source in your project directly    
