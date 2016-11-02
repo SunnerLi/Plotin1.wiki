@@ -1,6 +1,13 @@
 # Example Directory
 The following shows each type of the chart. You can check which type you want to use. The code is given at below.    
 <br/>
+You should import the package first. Since plotin1 is a wrapper of matplotlib, you should need to import the matplotlib if you want to show the image.    
+```python
+import matplotlib.pyplot as plt
+import plotin1 as pi1
+...
+```
+<br/>
 <br/>
 ## Bar Chart
 <p align="left">
