@@ -18,7 +18,7 @@ x = ['ROC', 'Japan', 'English', 'America', 'Singapore', 'Korea', 'Philippines']
 y = [[72, 77, 74, 74, 75, 70, 66], [78, 80, 80, 79, 79, 77, 69]]
 
 if __name__ == "__main__":
-    plt = BarChart(x, y, ["Male", "Female"])
+    plt = pi1.BarChart(x, y, ["Male", "Female"])
     plt.show()
 ```
 <br/>
@@ -32,7 +32,7 @@ y = [[1877, 1115, 1832, 1842, 731], [3860, 1772, 3368, 3229, 1781]]
 labels = ['Second half year', 'First half year']
 
 if __name__ == "__main__":
-    plt = BarStackChart(x, y, labels)
+    plt = pi1.BarStackChart(x, y, labels)
     plt.show()
 ```
 <br/>
@@ -45,7 +45,7 @@ x = ['Buring\nxiancao', 'Hot\norange\ntea', 'Hot\nred\nbean\nsoup', 'Coffee\nsmo
 y = [280, 200, 320, 120, 180]
 
 if __name__ == "__main__":
-    plt = BarhChart(x, y, ["Cups"])
+    plt = pi1.BarhChart(x, y, ["Cups"])
     plt.show()
 ```
 <br/>
@@ -59,7 +59,7 @@ x = ['The 6th selection area', 'The 5th selection area', 'The 4th selection area
 y = [[5, 2, 2, 2, 2, 4], [6, 5, 5, 7, 5, 6]]
 
 if __name__ == "__main__":
-    plt = BarhStackChart(x, y, ["Male", "Female"])
+    plt = pi1.BarhStackChart(x, y, ["Male", "Female"])
     plt.show()
 ```
 <br/>
@@ -72,7 +72,7 @@ x = [3, 4, 5, 6, 7, 8]
 y = [25, 26.5, 27, 26.5, 26, 25.5]
 
 if __name__ == "__main__":
-    plt = LineChart(x, y, ["Weight (kg)"])
+    plt = pi1.LineChart(x, y, ["Weight (kg)"])
     plt.show()
 ```
 <br/>
@@ -85,7 +85,7 @@ y = np.array([5000, 2500, 5830, 6670])
 x = ['Buy book', 'Deposit', 'Pocket money', 'Buy the model']
 
 if __name__ == "__main__":
-    plt = PieChart(x, y)
+    plt = pi1.PieChart(x, y)
     plt.show()
 ```
 <br/>
