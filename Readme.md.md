@@ -4,6 +4,10 @@
 <br\>
 <br\>
 ## Motivation   
+[You can press here to see the directory rapidly.](https://github.com/SunnerLi/Hurry/blob/master/Readme.md)
+<br\>
+<br\>
+## Motivation   
 In the tendency of big data and AI, it is important that using a glance method to show the result. However, it's not an easy way to show your result in a few lines. In the research period, the unique way to show the result might not the most important thing.      
 <br\>
 <br\>
