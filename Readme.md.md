@@ -3,7 +3,7 @@
 ### A simple matplotlib wrapper that can make you draw the result in 1 line
 <br\>
 <br\>
-## Motivation   
+## Directory   
 [You can press here to see the directory rapidly.](https://github.com/SunnerLi/Hurry/blob/master/Readme.md)
 <br\>
 <br\>
