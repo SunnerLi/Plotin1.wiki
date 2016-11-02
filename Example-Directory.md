@@ -56,3 +56,34 @@ if __name__ == "__main__":
     plt.show()
 ```
 <br/>
+## Line Chart
+<p align="left">
+  <img src="https://github.com/SunnerLi/chart/blob/master/img/lineChart1.jpg"/>
+</p>
+```python
+x = [3, 4, 5, 6, 7, 8]
+y = [25, 26.5, 27, 26.5, 26, 25.5]
+
+if __name__ == "__main__":
+    plt = LineChart(x, y, ["Weight (kg)"])
+    plt.show()
+```
+<br/>
+## Pie Chart
+<p align="left">
+  <img src="https://github.com/SunnerLi/chart/blob/master/img/pieChart1.jpg"/>
+</p>
+```python
+y = np.array([5000, 2500, 5830, 6670])
+x = ['Buy book', 'Deposit', 'Pocket money', 'Buy the model']
+
+if __name__ == "__main__":
+    plt = PieChart(x, y)
+    plt.show()
+```
+<br/>
+## Point Chart
+<p align="left">
+  <img src="https://github.com/SunnerLi/chart/blob/master/img/pointChart2.jpg"/>
+</p>
+The implementations of point chart is a little complicated, so you should see the code directly for more detail.     
