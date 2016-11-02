@@ -1,4 +1,5 @@
 # Example Directory
+The following shows each type of the chart. You can check which type you want to use. The code is given at below.    
 
 ## Bar chart
 <p align="left">
