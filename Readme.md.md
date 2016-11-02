@@ -13,8 +13,14 @@ This project focus on the **efficiency** to show the phenomenon. By this project
 To be notice, plotin1 isn't the substitution of the matplotlib. On the country, it's the wrapper of the matplotlib. In other words, it provides a simple way to show the statistic result. If you want to custom the layout of the chart, It's appropriate that you should use the original matplotlib to develop.    
 <br\>
 <br\>
+## Feature
+* Fast to plot    
+* Matplotlib-based wrapper    
+* Simple to use    
+<br\>
+<br\>
 ## Install
 1. ```apt-get install libfreetype6-dev```
 2. ```pip install matplotlib --grade```
-3. ```pip install style```
+3. ```pip install style```    
 Notice: The version of matplotlib should be over 1.4    
