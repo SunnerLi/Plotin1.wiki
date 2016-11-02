@@ -8,4 +8,5 @@ In the tendency of big data and AI, it is important that using a glance method t
 <br\>
 ## Abstract
 This project focus on the **efficiency** to show the phenomenon. By this project, you can show the result in **1** line code. This work use ggplot python as the background.    
-To be notice, plotin1 isn't the substitution of the matplotlib. On the country, it the wrapper of the matplotlib. In other words, it provides a simple way to show the statistic result. If you want to custom the layout of the chart, It's appropriate that you should use the original matplotlib to develope.    
+<br\>
+To be notice, plotin1 isn't the substitution of the matplotlib. On the country, it the wrapper of the matplotlib. In other words, it provides a simple way to show the statistic result. If you want to custom the layout of the chart, It's appropriate that you should use the original matplotlib to develop.    
