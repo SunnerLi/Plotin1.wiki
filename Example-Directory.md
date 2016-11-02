@@ -11,8 +11,8 @@ import plotin1 as pi1
 <br/>
 ## Content
 ```
-* ..._v2.py: The program that use plotin1 to draw the chart
-* .......py: The program that use numpy and matplotlib to draw
+* <file_name>_v2.py: The program that use plotin1 to draw the chart
+* <file_name>.py: The program that use numpy and matplotlib to draw
 ```
 <br/>
 <br/>
