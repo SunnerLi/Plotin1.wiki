@@ -4,7 +4,7 @@
 <br\>
 <br\>
 ## Directory   
-[You can press here to see the directory rapidly.](https://github.com/SunnerLi/Hurry/blob/master/Readme.md)
+[You can press here to see the directory rapidly.](https://github.com/SunnerLi/chart/wiki/Example-Directory)
 <br\>
 <br\>
 ## Motivation   
@@ -26,6 +26,8 @@ To be notice, plotin1 isn't the substitution of the matplotlib. On the country, 
 <br\>
 ## Install
 1. ```apt-get install libfreetype6-dev```
-2. ```pip install matplotlib --grade```
-3. ```pip install style```    
+2. ```pip install numpy```
+3. ```pip install matplotlib --grade```
+4. ```pip install style```    
+
 Notice: The version of matplotlib should be over 1.4    
