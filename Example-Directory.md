@@ -9,6 +9,13 @@ import plotin1 as pi1
 ```
 <br/>
 <br/>
+## Content
+```
+* ..._v2.py: The program that use plotin1 to draw the chart
+* .......py: The program that use numpy and matplotlib to draw
+```
+<br/>
+<br/>
 ## Bar Chart
 <p align="left">
   <img src="https://github.com/SunnerLi/chart/blob/master/img/barChart3.jpg"/>
