@@ -6,5 +6,5 @@
 [You can press here to see the directory rapidly.](https://github.com/SunnerLi/chart/wiki/Example-Directory)
 
 ## Status
-This repository will not be maintained anymore. You can just use the high-leyer package such as seaborn to achieve the task you want to do. The article shows how to complete the math test example by seaborn.     
+This repository will not be maintained anymore. You can just use the high-leyer package such as seaborn to achieve the task you want to do. The article shows how to complete the math test example by seaborn.
 The older code will still left. You can keep using in the future.     
